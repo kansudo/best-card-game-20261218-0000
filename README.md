@@ -6,7 +6,7 @@
 
 **288 unique cards · 18 rival keepers · 9 campaign harbours · 36 relics · 24 weathers · 12 endings (6 victory, 6 defeat) · 6 modes.**
 
-An entry for the make.fun bounty [Make the best card game](https://make.fun/competitions/best-card-game-20261218-0000).
+An entry for the make.fun bounty [Make the best card game](https://make.fun/bounty/best-card-game-20261218-0000).
 
 A lighthouse keepers' card duel. Each round the rival keeper commits to a shown intent — suit and lane markers you can read — and you answer card by card across three lanes (the Quay, the Tower, the Roads), then ring the bell and watch the lanes clash. Flame beats Stone beats Gale beats Tide beats Flame; weather, lane ground, combos and relics all feed one readable power number per card. Sink the rival's light before yours goes out.
 
